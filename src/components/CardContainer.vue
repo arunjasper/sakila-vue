@@ -1,0 +1,21 @@
+<template>
+    <div class="card-container">
+        <slot></slot>
+    </div>
+</template>
+
+<style scoped>
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0px 200px 10px 200px;
+}
+
+@media (max-width: 1000px) {
+    .card-container {
+        padding: 0;
+    }
+}
+</style>
